@@ -81,7 +81,8 @@ L3-07/
 │   ├── __init__.py
 │   └── test_api.py              # End-to-end pytest integration suite
 ├── Output/
-│   └── Screenshot 2026-12-04 170811.png
+│   └── Output.png               # Sample live dashboard & streaming output screenshot
+├── main.py                      # Root ASGI entrypoint shim (re-exports app.main:app)
 ├── .env.example                 # Environment variable template
 ├── .gitignore                   # Git ignore rules (.env, caches, local databases)
 ├── requirements.txt             # Python dependencies
